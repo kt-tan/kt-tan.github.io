@@ -12,7 +12,7 @@ tags:
   - 堅持
 ---
 
-![](/images/kè-sio̍k-kian-chhî.jpg)
+![](/images/ke-siook-kian-chhi.jpg)
 
 給自己一個繼續堅持下去的目標
 
