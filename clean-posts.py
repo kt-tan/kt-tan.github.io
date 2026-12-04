@@ -6,7 +6,7 @@ clean-posts.py
 
 import os
 
-VAULT = "/Users/kongtat/Library/Mobile Documents/iCloud~md~obsidian/Documents/puh-inn/2 kt-lab.tw/posts"
+VAULT = os.path.expanduser("~/Library/Mobile Documents/iCloud~md~obsidian/Documents/puh-inn/2 kt-lab.tw/posts")
 
 INVALID_CHARS = ['\x08']  # backspace，以後可以加其他字元
 

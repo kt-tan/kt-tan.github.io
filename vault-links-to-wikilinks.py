@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-VAULT_POSTS = "/Users/kongtat/Library/Mobile Documents/iCloud~md~obsidian/Documents/puh-inn/2 kt-lab.tw/posts"
+VAULT_POSTS = os.path.expanduser("~/Library/Mobile Documents/iCloud~md~obsidian/Documents/puh-inn/2 kt-lab.tw/posts")
 DRY_RUN = "--write" not in sys.argv
 
 def parse_frontmatter(content):

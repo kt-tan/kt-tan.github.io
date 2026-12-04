@@ -18,9 +18,9 @@ import shutil
 import subprocess
 import sys
 
-VAULT_POSTS = "/Users/kongtat/Library/Mobile Documents/iCloud~md~obsidian/Documents/puh-inn/2 kt-lab.tw/posts"
-WEBSITE_POSTS = "/Users/kongtat/website/kt-lab/content/posts"
-CONVERT_SCRIPT = "/Users/kongtat/website/kt-lab/convert-wikilinks.py"
+VAULT_POSTS = os.path.expanduser("~/Library/Mobile Documents/iCloud~md~obsidian/Documents/puh-inn/2 kt-lab.tw/posts")
+WEBSITE_POSTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "content/posts")
+CONVERT_SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "convert-wikilinks.py")
 DRY_RUN = "--write" not in sys.argv
 
 # 清除 vault 非法字元

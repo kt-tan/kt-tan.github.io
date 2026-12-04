@@ -8,7 +8,7 @@ convert-wikilinks.py
 import os
 import re
 
-POSTS = "/Users/kongtat/website/kt-lab/content/posts"
+POSTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "content/posts")
 BASE_URL = "https://kt-lab.tw"
 
 def parse_frontmatter(content):
