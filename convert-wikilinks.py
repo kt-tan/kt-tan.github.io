@@ -71,6 +71,10 @@ for fname in os.listdir(POSTS):
     if title and date:
         vault_stem = f"{date} {title}"
         lookup[vault_stem] = {"title": title, "abs_url": abs_url}
+        # vault 檔名會拿掉檔名不能用的字元（title 有 ? 或 / 時檔名跟 title 對不上），
+        # wikilink 指向的是檔名，所以再放一組拿掉這些字元的鍵
+        # — Claude Code／claude-opus-5-5／effort:未知／2026-12-04
+        lookup.setdefault(re.sub(r'[\\/:*?"<>|]', "", vault_stem), lookup[vault_stem])
 
     # 也保留舊格式 yyyymmdd-slug 支援過渡期
     lookup[stem] = {"title": title or stem, "abs_url": abs_url}
