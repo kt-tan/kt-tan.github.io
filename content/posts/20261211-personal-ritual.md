@@ -2,7 +2,9 @@
 title: 刷牙的儀式感
 date: 2026-12-11
 site: kt-lab
-url: /2026/11/personal-ritual
+url: /2026/12/personal-ritual
+aliases:
+  - /2026/11/personal-ritual/
 categories:
   - Yoga 瑜伽
   - Unlearn 重新學習
