@@ -2,7 +2,7 @@
 title: 往上和往下
 date: 2026-12-12
 site: kt-lab
-url: /2026/11/upward-downward
+url: /2026/12/upward-downward
 categories:
   - Yoga 瑜伽
 tags:
