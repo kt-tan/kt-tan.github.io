@@ -2,7 +2,9 @@
 title: "「表面上看，彷彿緊繃是問題，而瑜珈是解答」"
 date: 2015-08-31
 site: kt-lab
-url: /2015/09/sensory-perception/
+url: /2015/08/sensory-perception
+aliases:
+  - /2015/09/sensory-perception/
 categories:
   - Somatics 身心練習
 tags:

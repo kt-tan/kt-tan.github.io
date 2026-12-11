@@ -57,7 +57,7 @@ tags:
 
 [延伸閱讀]
 [正念到底是要幹嘛用的？](https://kt-lab.tw/2015/11/what-is-mindfulness-for/)
-[「從自己的經驗來讀」](https://kt-lab.tw/2015/10/direct-experience-2/)
+[「從自己的經驗來讀」](https://kt-lab.tw/2015/09/direct-experience-2/)
 [一場爭取休息時間的戰爭！](https://kt-lab.tw/2016/07/fight-for-your-right-to-rest/)
 [簡單的答案](https://kt-lab.tw/2015/06/easy-answers/)
 [練習的道路，在地圖以外的地方](https://kt-lab.tw/2018/12/authoritative/)

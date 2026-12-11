@@ -2,7 +2,9 @@
 title: "「從自己的經驗來讀」"
 date: 2015-09-30
 site: kt-lab
-url: /2015/10/direct-experience-2/
+url: /2015/09/direct-experience-2
+aliases:
+  - /2015/10/direct-experience-2/
 categories:
   - Somatics 身心練習
 tags:
