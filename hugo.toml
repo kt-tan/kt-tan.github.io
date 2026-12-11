@@ -3,6 +3,9 @@ languageCode = "zh-tw"
 title = "KT Lab 身心實驗室"
 theme = "mainroad"
 canonifyURLs = true
+# 只寫日期的文章以台灣時間零點起算；沒設的話會當 UTC，台灣早上八點前 push 的當天文章會被當成未來文章跳過
+# — Claude Code／claude-opus-5-5／effort:未知／2026-12-12
+timeZone = "Asia/Taipei"
 
 [permalinks]
   posts = "/:year/:month/:slug/"
