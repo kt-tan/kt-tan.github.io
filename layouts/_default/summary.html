@@ -12,7 +12,7 @@
 		<div class="list__meta meta">{{ partial "post_meta/date.html" . }}</div>
 	</header>
 	<div class="content list__excerpt post__content clearfix">
-		{{ .Summary }}
+		{{ .Content }}
 	</div>
 	<div class="list__meta meta">{{ partial "post_meta/categories.html" . }}</div>
 	{{- if .Site.Params.readmore }}
