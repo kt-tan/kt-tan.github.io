@@ -1,5 +1,5 @@
 ---
-title: 日子
+title: "日子日子"
 date: 2026-12-19
 site: kt-lab
 url: /2026/12/nichi-nichi/
