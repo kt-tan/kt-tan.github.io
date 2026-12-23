@@ -1449,3 +1449,9 @@ textarea {
 .tag-cloud__item:hover {
 	color: #000 !important;
 }
+
+/* 訂閱區塊的 RSS 說明 */
+.widget-rss {
+	margin: 10px 0 0;
+	font-size: .875rem;
+}
