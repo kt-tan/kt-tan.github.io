@@ -6,6 +6,10 @@
 {{- else -}}
 {{- $pages = $pctx.Pages -}}
 {{- end -}}
+{{- /* 首頁 feed 只收文章，不收關於、課表等固定頁面 — Claude Code／claude-opus-5-6／effort:未知／2026-12-23 */ -}}
+{{- if .IsHome -}}
+{{- $pages = where $pages "Section" "posts" -}}
+{{- end -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
 {{- $pages = $pages | first $limit -}}

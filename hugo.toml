@@ -20,6 +20,11 @@ timeZone = "Asia/Taipei"
   mediaType = "application/rss+xml"
   baseName = "rss"
 
+# 每份 RSS 只輸出最近 50 篇；不設的話會輸出全站全文，檔案隨發文一直變大
+# — Claude Code／claude-opus-5-6／effort:未知／2026-12-23
+[services.rss]
+  limit = 50
+
 [Params]
   subtitle = "瑜伽 靜坐 覺知 身心諮詢 一對一私人課"
   post_meta = ["date", "categories"]
