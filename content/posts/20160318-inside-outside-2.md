@@ -13,7 +13,7 @@ tags:
 
 我們一直以為一定有裡面，也有外面；而且，裡面就是裡面，外面就是外面。很多時候這樣想，這樣看，也沒錯。
 
-不過有些時候，有些狀況，說不定，只有一面。我們早就習慣要趕緊區辨清楚，「說，你們誰是裡面的，誰是外面的」，天知道，有時候就真的就只有一面啊。[裡面就是外面，外面就是裡面](https://kt-lab.tw/inside-outside/)。
+不過有些時候，有些狀況，說不定，只有一面。我們早就習慣要趕緊區辨清楚，「說，你們誰是裡面的，誰是外面的」，天知道，有時候就真的就只有一面啊。[裡面就是外面，外面就是裡面](https://kt-lab.tw/2015/12/inside-outside/)。
 
 [![Möbius_strip](/images/Mobius_strip.jpg)](/images/Mobius_strip.jpg) By [David Benbennick](//commons.wikimedia.org/wiki/User:Dbenbenn "User:Dbenbenn") \- Own work, [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/ "Creative Commons Attribution-Share Alike 3.0"), https://commons.wikimedia.org/w/index.php?curid=50359
 

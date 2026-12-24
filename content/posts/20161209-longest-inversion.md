@@ -22,7 +22,7 @@ tags:
 
 ![](http://www.thenational.ae/storyimage/AB/20150621/ARTICLE/150629805/AR/0/&NCS_modified=20150621220924&MaxW=640&imageVersion=default&AR-150629805.jpg) [photo source](http://www.thenational.ae/uae/health/dubai-expats-record-breaking-handstand-to-mark-international-yoga-day)
 
-那世界上最久的頭倒立呢？2015年的[「國際瑜珈日」](https://kt-lab.tw/international-yoga-day/)，一位四十一歲的瑜珈老師（教學有十五年經驗），他的[頭倒立紀錄](http://www.thenational.ae/uae/health/dubai-expats-record-breaking-handstand-to-mark-international-yoga-day)是六十一分鐘。
+那世界上最久的頭倒立呢？2015年的[「國際瑜珈日」](https://kt-lab.tw/2015/06/international-yoga-day/)，一位四十一歲的瑜珈老師（教學有十五年經驗），他的[頭倒立紀錄](http://www.thenational.ae/uae/health/dubai-expats-record-breaking-handstand-to-mark-international-yoga-day)是六十一分鐘。
 
 這只是我隨手簡單查詢網路的結果。手倒立和頭倒立的長時間停留紀錄，剛好分別是年輕女孩（還有小朋友）和年紀大一點的叔叔。（再花多一點時間查詢的話，我相信還有其他的案例，但手倒立和頭倒立的「最長時間」約莫就是這樣的比例吧。）
 

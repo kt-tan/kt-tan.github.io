@@ -28,7 +28,7 @@ Leslie Kaminoff 有次上課時這麼說，
 
 ![](/images/若蟲.jpg)
 
-我想換個角度來講這件事。五月「499之亂」時，我也在臉書上重貼了舊文[「你真的需要吃到飽嗎？」](https://kt-lab.tw/all-you-can-eat/)。從「吃到飽」讓我想到反向的操作：練習清楚意識到自己已經吃飽了。
+我想換個角度來講這件事。五月「499之亂」時，我也在臉書上重貼了舊文[「你真的需要吃到飽嗎？」](https://kt-lab.tw/2016/01/all-you-can-eat/)。從「吃到飽」讓我想到反向的操作：練習清楚意識到自己已經吃飽了。
 
 我的操作做法很簡單：晚飯之後不再進食。用這一陣子的流行觀念來說，就是「間歇性斷食法」。如果不講「間歇性斷食法」這種新名詞的話，也就是不吃宵夜罷了。（當然間歇性斷食法還有很多種選項，請在安全的情況下適當練習。）
 
@@ -49,7 +49,7 @@ Leslie Kaminoff 有次上課時這麼說，
 那肌肉到底要鍛練到什麼程度才夠？天知道，就繼續練、繼續練啊。**不是一直練動作，而是練習靜下心來觀察身心狀態啦！**
 
 延伸閱讀：
-[其實，我家也有很漂亮的吸塵器](https://kt-lab.tw/vacuum-cleaner/)
-[別被政客騙了](https://kt-lab.tw/dont-be-fooled-by-politicians/)
-[揉麵糰](https://kt-lab.tw/kneading-dough/)
-[按部就班，即興演出](https://kt-lab.tw/improvisation/)
+[其實，我家也有很漂亮的吸塵器](https://kt-lab.tw/2010/10/vacuum-cleaner/)
+[別被政客騙了](https://kt-lab.tw/2016/04/dont-be-fooled-by-politicians/)
+[揉麵糰](https://kt-lab.tw/2015/05/kneading-dough/)
+[按部就班，即興演出](https://kt-lab.tw/2016/03/improvisation/)

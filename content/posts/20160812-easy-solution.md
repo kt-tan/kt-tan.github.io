@@ -31,7 +31,7 @@ categories:
 
 **沒有自我觀察，自我認識，自我探索，只想要找快速，萬用的解答或藥方，終究不會有長期的助益，終究不是解決問題的方式。**
 
-無論如何，一定想要一招治百病的話，那這裡還是提供一招吧：靜坐。什麼？嫌靜坐太累，那就躺下來，試試 [constructive rest](https://kt-lab.tw/quieten-the-minds/) 吧！
+無論如何，一定想要一招治百病的話，那這裡還是提供一招吧：靜坐。什麼？嫌靜坐太累，那就躺下來，試試 [constructive rest](https://kt-lab.tw/2016/08/quieten-the-minds/) 吧！
 
 * * *
 

@@ -21,7 +21,7 @@ tags:
 
 > Wer sich nicht bewegt, spürt seine Fesseln nicht. Those who do not move do not notice their chains. 不動的人，不會意識到自己身上的枷鎖。
 
-對我來說，[「瑜伽到底在練什麼」](https://kt-lab.tw/?s=%E7%91%9C%E4%BC%BD%E5%88%B0%E5%BA%95%E5%9C%A8%E7%B7%B4%E4%BB%80%E9%BA%BC) 或者[「為什麼要練瑜伽」](https://kt-lab.tw/page/3/?s=%E7%82%BA%E4%BB%80%E9%BA%BC%E8%A6%81) 這樣的問題，最簡單的回答就是前面 Luxembourg 的那番話語。（這兩年 Feldenkrais Method 在台灣愈來愈流行，愛好 Feldenkrais Method 的朋友，不覺得 Moshe Feldenkrais 的基本概念，和 Luxembourg 的這話非常有異曲同工之妙嗎？）
+對我來說，[「瑜伽到底在練什麼」](https://kt-lab.tw/search/?q=%E7%91%9C%E4%BC%BD%E5%88%B0%E5%BA%95%E5%9C%A8%E7%B7%B4%E4%BB%80%E9%BA%BC) 或者[「為什麼要練瑜伽」](https://kt-lab.tw/search/?q=%E7%82%BA%E4%BB%80%E9%BA%BC%E8%A6%81) 這樣的問題，最簡單的回答就是前面 Luxembourg 的那番話語。（這兩年 Feldenkrais Method 在台灣愈來愈流行，愛好 Feldenkrais Method 的朋友，不覺得 Moshe Feldenkrais 的基本概念，和 Luxembourg 的這話非常有異曲同工之妙嗎？）
 
 > 所以我們得動，我們得移動，我們得運動，我們得活動。不動不知道，不動不會知道。所以我們得靜下來，不靜下來，也不會知道。所以我們得想辦法去理清楚，到底什麼是什麼。所以我們練瑜珈。
 
@@ -37,7 +37,7 @@ tags:
 
 我們可能都還不夠勇敢，就像 Arjuna 一樣，想辦法找個貌似冠冕堂皇的理由推托，彷彿保持沉默、不選邊站、沒有立場，就是最清高的表現。
 
-我們都曾是（或者一直還是）懵懂階段的 Arjuna，覺得政治很骯髒，不值得討論，不屑於討論，或者以台灣的脈絡來看，就只是兩手一攤，講一句「反正藍綠都一樣爛啦」。**但是我們有選擇（還好目前為止我們還有選擇的機會）** ：我們也可以開始練習張看眼睛，仔細聆聽，觀察，訓練自己[分辨世事、人心](https://kt-lab.tw/?s=viveka) 的技巧。
+我們都曾是（或者一直還是）懵懂階段的 Arjuna，覺得政治很骯髒，不值得討論，不屑於討論，或者以台灣的脈絡來看，就只是兩手一攤，講一句「反正藍綠都一樣爛啦」。**但是我們有選擇（還好目前為止我們還有選擇的機會）** ：我們也可以開始練習張看眼睛，仔細聆聽，觀察，訓練自己[分辨世事、人心](https://kt-lab.tw/search/?q=viveka) 的技巧。
 
 常來我這邊上課的朋友應該知道，我基本上不會在教室裡直接討論政治（畢竟同學們花錢花時間來這裡的目的不會是聽我講這些）。但我的態度、我的基本立場一直是這樣子的：
 

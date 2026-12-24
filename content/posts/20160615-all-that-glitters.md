@@ -41,5 +41,5 @@ categories:
 
 * * *
 
-* 有興趣的話，也請參看兩篇舊文：[「愛吃重鹹還是愛吃清淡？」](https://kt-lab.tw/idol-loving/)、[「《卡拉瑪經》裡的重要提醒」](https://kt-lab.tw/great-response/)。 
+* 有興趣的話，也請參看兩篇舊文：[「愛吃重鹹還是愛吃清淡？」](https://kt-lab.tw/2012/09/idol-loving/)、[「《卡拉瑪經》裡的重要提醒」](https://kt-lab.tw/2015/06/great-response/)。 
   * 不然聽聽歌也好：世界名曲，[Stairway to Heaven](https://www.youtube.com/watch?v=qHFxncb1gRY)。（There's a lady who's sure all that glitters is gold, and she's buying a stairway to heaven…）

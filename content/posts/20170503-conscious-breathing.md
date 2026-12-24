@@ -32,4 +32,4 @@ categories:
 
 我試著驗證看看持續的效果。回到電腦前打這篇文章，才打個兩三行，就發現自己的緊繃又微微出現。OK, 動作暫停下來。再一次設定，像在 Constructive Rest 的狀態，像是在練習 Alexander Techniqe 的狀態（"Directions", "Inhibitions"），像是在靜坐的狀態，像是真的專心在品味自己呼吸的狀態。確認狀態設定好了，手才再回到電腦鍵盤上。一行字一行字慢慢浮出來，嗯，還好，呼吸還在，有意識的呼吸還在。
 
-啊這不就是[安那般那念](https://kt-lab.tw/not-a-blanket-accetance/)嘛。
+啊這不就是[安那般那念](https://kt-lab.tw/2016/04/not-a-blanket-accetance/)嘛。

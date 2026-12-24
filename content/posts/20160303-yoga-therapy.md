@@ -23,11 +23,11 @@ tags:
 
 然後我們試著看醫生，西醫看完看中醫，中醫看完看民俗、另類療法，接著拜拜求神求佛求上帝，算命排生命靈數排塔羅，咒語從漢語唸到梵語唸到藏語唸到夏威夷語（聽過 Hooponopono 吧？）。
 
-![](/images/help-yourself.jpg) [source](http://adsoftheworld.com/media/ambient/cvv_suicide_prevention_center_help_yourself_1?size=_original)，也請參考[「解脫道上不會有伴，就你自己。」這篇文章。](https://kt-lab.tw/help-yourself/)
+![](/images/help-yourself.jpg) [source](http://adsoftheworld.com/media/ambient/cvv_suicide_prevention_center_help_yourself_1?size=_original)，也請參考[「解脫道上不會有伴，就你自己。」這篇文章。](https://kt-lab.tw/2012/06/help-yourself/)
 
 也有的人剛好接觸到瑜珈，也有的人高舉著「療癒」的旗幟在賣瑜珈。
 
-瑜珈好像的確有些[「療效」](https://kt-lab.tw/context/)，不是嗎？要不然為什麼我們要辛辛苦苦地下完班、週末假日還抽空來折磨自己？
+瑜珈好像的確有些[「療效」](https://kt-lab.tw/2016/02/context/)，不是嗎？要不然為什麼我們要辛辛苦苦地下完班、週末假日還抽空來折磨自己？
 
 回想看看上一次去按摩（或者推拿、整脊）的美好經驗，整個人慢慢地鬆開來，肌肉、筋膜、神經、情緒。但可能在回家的路上，在隔天睡醒下床之後，在一陣辦公室緊張的作業、操勞不停的家事工作之後，那些美好的體驗全然消逝無蹤，不知道躲到哪去了。
 
