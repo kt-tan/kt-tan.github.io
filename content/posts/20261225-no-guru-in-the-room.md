@@ -1,5 +1,5 @@
 ---
-title: "我的教室裡面沒有上師的照片""
+title: "我的教室裡面沒有上師的照片"
 date: 2026-12-25
 site: kt-lab
 url: /2026/12/no-guru-in-the-room/
