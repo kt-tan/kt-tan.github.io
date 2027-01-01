@@ -7,7 +7,7 @@ categories:
   - Bhavana 靜坐
 tags:
   - yoganidra
-  - 站椿
+  - 站樁
 
 ---
 

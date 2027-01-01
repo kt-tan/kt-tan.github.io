@@ -19,23 +19,23 @@ categories:
 
 哪些事看起來簡單，哪些事看起來困難，標準自然是人人心中各有一把自己的伸縮尺，該怎麼量就怎麼量。B.K.S. Iyengar 有他的體會，有他的學習歷程。正如每個人也都有自己的生命史，她覺得難的，我不一定覺得難，她覺得容易的，對我來說也可能是 Mission Impossible。
 
-[山式（tadasana）](https://www.google.com.tw/search?q=tadasana&client=safari&rls=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi9hMzf5LjQAhXFjJQKHc8oAL8Q_AUICCgB&biw=1280&bih=689)或者[「站椿」](https://www.google.com.tw/search?q=%E7%AB%99%E6%A4%BF&client=safari&rls=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiswbTO5bjQAhVMv5QKHaQ1A8IQ_AUICCgB&biw=1280&bih=689)看起來簡單多了。
+[山式（tadasana）](https://www.google.com.tw/search?q=tadasana&client=safari&rls=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi9hMzf5LjQAhXFjJQKHc8oAL8Q_AUICCgB&biw=1280&bih=689)或者[「站樁」](https://www.google.com.tw/search?q=%E7%AB%99%E6%A4%BF&client=safari&rls=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiswbTO5bjQAhVMv5QKHaQ1A8IQ_AUICCgB&biw=1280&bih=689)看起來簡單多了。
 
 ![](http://www.miyukikan.com/uploads/1/1/9/9/11998824/6534562.jpg?403) [pix source](http://www.miyukikan.com/what_is_yi_quan.html)
 
 看起來。
 
-「大成拳」（又名「意拳」）的創始人王薌齋（1890-1963，師承形意拳老師郭雲深）在《大成拳論》裡說過，「要知拳真髓，首由站椿起」。這位王先生是這樣講解站椿要領的：
+「大成拳」（又名「意拳」）的創始人王薌齋（1890-1963，師承形意拳老師郭雲深）在《大成拳論》裡說過，「要知拳真髓，首由站樁起」。這位王先生是這樣講解站樁要領的：
 
 > 站樁，即立穩平均之站立也。初習為基本樁。習時須首先將全體之間架配備安排妥當，內清虛而外脫換，鬆和自然。頭直、目正、身端、頂豎、神莊、力均、氣靜、息平，意思遠望，髮挺腰鬆，周身關節似有微曲之意。掃除萬慮，默對長空。內念不外游，外緣不內侵。以神光朗照巔頂，虛靈獨存。渾身毛髮有長伸直豎之勢，周身內外舒適挺撥。覺如雲端寶樹，上有繩吊繫，下有木支撐。其悠揚相依之神情，喻曰空氣游泳，殊相近也。
 
-「站椿，即立穩平均之站立也」，拿到瑜珈體位法的世界來說，大概就是說，Iyengar 系統裡的「山式」（tadasana）（整個人要像山一樣那~摸~穩定），就是 Ashtanga 系統裡的 Samasthiti（sama 就是平等、平均之意，sthiti 指的約莫是建立、維持[某種狀態]）。
+「站樁，即立穩平均之站立也」，拿到瑜珈體位法的世界來說，大概就是說，Iyengar 系統裡的「山式」（tadasana）（整個人要像山一樣那~摸~穩定），就是 Ashtanga 系統裡的 Samasthiti（sama 就是平等、平均之意，sthiti 指的約莫是建立、維持[某種狀態]）。
 
 光要練到「上有繩吊繫，下有木支撐」就不是那麼容易的事。看起來簡單，多半都是因為我們只是匆匆一瞥，看不出個所以然來，只從最粗的形狀上判斷，才會把複雜、神奇、奧妙的事情，誤認為簡單平凡。
 
 以前在大教室繳錢當學生的時候，最喜歡去上還不認識的老師的基礎課，每一次都是有趣的旅程，看一位一位老師如何介紹他們心目中的「基礎」，總是帶來滿滿的收獲。同時還讓我能以某種自以為是的角度，快速地認識新的老師。
 
-現在每天在教課，最喜歡教的，也就是基礎課。（謎之音：反正自己也做不到單手手倒立，或者兩條腿掛在脖子上的「高難度」動作，教來教去，也就是這些「簡單的」。）我們不太可能在基礎課一次站椿站個半小時（下次來試試？ XD），但如果可以的話，我會挑出各種看似簡單的動作，像是單腳站立的樹式，和同學一起玩玩簡單裡的不簡單。
+現在每天在教課，最喜歡教的，也就是基礎課。（謎之音：反正自己也做不到單手手倒立，或者兩條腿掛在脖子上的「高難度」動作，教來教去，也就是這些「簡單的」。）我們不太可能在基礎課一次站樁站個半小時（下次來試試？ XD），但如果可以的話，我會挑出各種看似簡單的動作，像是單腳站立的樹式，和同學一起玩玩簡單裡的不簡單。
 
 我知道，很多同學會跳出來說，「樹式才不簡單呢，我根本就站不穩呀」，但也有同學心裡偷偷念著，「怎麼又是這無聊的樹式」。對我來說，這種情況剛剛好，每個人都有自己的挑戰。
 
