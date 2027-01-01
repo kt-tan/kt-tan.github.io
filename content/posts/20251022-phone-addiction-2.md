@@ -2,7 +2,10 @@
 title: "我一點也不想說服你別浪費時間滑手機"
 date: 2025-10-22
 site: kt-lab
-url: /2025/10/phone-addction/
+url: /2025/10/phone-addiction-2/
+aliases:
+  - /2025/10/phone-addction/
+  - /phone-addction/
 categories:
   - Unlearn 重新學習
   - What We Talk About When We Talk About Practice 當我們討論練習

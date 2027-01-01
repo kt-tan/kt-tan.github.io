@@ -40,5 +40,5 @@ tags:
 [浪費時間](https://kt-lab.tw/2015/07/wasting-time/)
 [非得填滿不可嗎？](https://kt-lab.tw/2015/09/cool-boredom/)
 [遊走在意識與無意識之間](https://kt-lab.tw/2025/02/writing-100days-063/)
-[我一點也不想說服你別浪費時間滑手機](https://kt-lab.tw/2025/10/phone-addction/)
+[我一點也不想說服你別浪費時間滑手機](https://kt-lab.tw/2025/10/phone-addiction-2/)
 [厭離的厭，不是討厭的厭](https://kt-lab.tw/2026/05/satiate-nibbida/)
